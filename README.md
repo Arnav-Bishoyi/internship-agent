@@ -1,6 +1,6 @@
 # Internship agent
 
-A single-user Python worker for Summer 2027 US and India internships. It runs on an awake Mac, reads LinkedIn job alerts, discovers employer postings, accepts roles through a private Discord command, and checks the live Google Sheets tracker immediately before every submission.
+A single-user Python worker for Summer internships. It runs on an awake Mac, reads LinkedIn job alerts, discovers employer postings, accepts roles through a private Discord command, and checks the live Google Sheets tracker immediately before every submission.
 
 ## Start
 
